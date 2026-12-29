@@ -1,6 +1,3 @@
-# The walkthrough: Weeks 1 to 4 in pictures
-
-Follow one donor, Kenneth Sterling, and you've followed the project. In Week 1, an AI tool thanks him for a gift that never arrived. By Week 4, a person has phoned him.
 
 To click through this yourself, see [Run it](../README.md#run-it).
 
