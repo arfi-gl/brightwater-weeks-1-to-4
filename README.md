@@ -13,7 +13,7 @@ The client is **Brightwater Children's Trust**, a charity that runs a children's
 |---|---|
 | 10 minutes | Read [the walkthrough](docs/walkthrough.md). It has pictures, and there's nothing to install |
 | 20 to 40 minutes | [Run it](#run-it) and follow the guided tour, clicking through every app yourself |
-| An interest in the teaching | Read [how each week is designed](docs/course_design.md), then open `learners_get/` and `course_team/` |
+| An interest in course design | Read [how each week is designed](docs/course_design.md), then open `learners_get/` and `course_team/` |
 
 ## Run it
 Everything runs on your own computer. You don't need any accounts or an AI key.
@@ -66,7 +66,6 @@ The first start needs internet and can take a few minutes. When it says "Ready",
 | **3** | "What will it cost, and where does our data go?" | Compare three AI models without knowing which is which, work out the costs, and send less data to the AI | The treasurer pushes back |
 | **4** | "Is anyone really using it?" | Study the results of a two-week trial, ship one improvement and hand the work over | Staff explain why they did or didn't use it |
 
-It's one repo that grows each week, at about 5.75 hours a week. Week 5 is a break.
 
 **There are no agents yet, on purpose.** In these weeks, ordinary code decides who to contact, the AI only drafts, and a person approves every letter. Learners start building agents in Week 6, with those rules and checks around them.
 
@@ -95,21 +94,3 @@ Olympus is Great Learning's learning platform.
 | [`story/`](story/) | The story as one illustrated page. Download it and open it in a browser |
 | [`screenshots/`](screenshots/) | Pictures of the main screens |
 
-## What's live and what's saved
-- **Live:** every app, list, check, block and test.
-- **Saved:** the AI's words. Claude wrote the letters and Luke's answers earlier, and they're replayed here. That's why you don't need a key.
-
-To ask Luke anything you like, create a file called `.env` in the top folder with one line, `ANTHROPIC_API_KEY=your-key`. Then start with `bash start.sh --live-luke`, or `start.bat --live-luke` on Windows. A call costs a few cents. Git ignores that file, so your key won't be uploaded.
-
-## Where it stands
-**Built and tested:** Weeks 1 to 4, the CRM, Luke's chat and the learner portal. The automatic tests pass.
-
-**Not done yet:** a pilot with real learners, so the hours are estimates. Nothing is hosted online, and Weeks 6 to 10 aren't built. [What's still open](docs/course_design.md#whats-still-open) has the full list.
-
-## If something goes wrong
-| Problem | What to do |
-|---|---|
-| "This needs uv" | Install it with the line above, then open a new terminal |
-| "Port … is already in use" | It's probably already running. Open http://localhost:8150, or stop the other one with Ctrl+C |
-| A page looks different from the tour | Press **Start again** at the top of the tour, then reload the page |
-| An app won't start | Look in `run/` for its log. The [walkthrough](docs/walkthrough.md) works without it |
