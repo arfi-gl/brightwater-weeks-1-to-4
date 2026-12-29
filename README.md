@@ -37,7 +37,7 @@ Then close the terminal and open a new one.
 **2. Get the repo.**
 
 ```bash
-git clone https://github.com/ahrazarfi/brightwater-weeks-1-to-4.git
+git clone https://github.com/arfi-gl/brightwater-weeks-1-to-4.git
 ```
 
 ```bash
