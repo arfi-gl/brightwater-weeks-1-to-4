@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}Change history{% endblock %}
+{% macro shown(k, v) %}{% if v is none or v == "" %}empty{% elif k == "amount" %}{{ v|money }}{% elif k in ("do_not_contact", "email_opt_out", "is_capital", "is_sponsor") %}{{ "yes" if v else "no" }}{% elif v is string and v|length == 10 and v[4] == "-" %}{{ v|day }}{% elif k in ("looked_after_by", "staff_id") %}{{ staff_names().get(v, v) }}{% else %}{{ v }}{% endif %}{% endmacro %}
+{% block main %}
+<div class="head"><h1>Change history</h1><p>The latest {{ rows|length }} changes in this copy</p></div>
+{% if problem %}<p class="notice bad" role="alert">{{ problem }}</p>{% endif %}
+{% if rows %}<div class="card scroll"><table><thead><tr><th>When</th><th>Who</th><th>What</th><th>Donor</th><th>Details</th><th></th></tr></thead><tbody>
+{% for r in rows %}<tr{% if r.undone %} class="undone"{% endif %}><td>{{ r.made_at[:10]|day }}, {{ r.made_at[11:16] }} UTC</td><td>{{ r.staff or "–" }}</td>
+<td>{{ r.action|label }} {{ {"donors": "donor", "gifts": "gift", "contacts": "contact", "tasks": "task", "planned_asks": "planned request"}[r.table_name] }}</td>
+<td>{% if r.donor %}<a href="/donors/{{ r.donor_id }}">{{ r.donor }}</a>{% else %}–{% endif %}</td>
+<td>{% if r.action in ("changed", "moved") %}{% for k in r.after %}<div>{{ k|label }}: {{ shown(k, r.before[k]) }} → {{ shown(k, r.after[k]) }}</div>{% endfor %}
+{% else %}{% set row = r.after or r.before %}{% for k in ("amount", "gift_date", "contact_type", "contact_date", "description", "due_date", "notes") if row.get(k) %}{{ row[k]|label if k == "contact_type" else shown(k, row[k]) }}{% if not loop.last %}, {% endif %}{% endfor %}{% endif %}</td>
+<td>{% if r.undone %}Undone{% else %}<form method="post" action="/history/{{ r.id }}/undo"><button class="second">Undo</button></form>{% endif %}</td></tr>{% endfor %}
+</tbody></table></div>{% else %}<p class="empty">Nothing has been changed yet.</p>{% endif %}
+{% endblock %}

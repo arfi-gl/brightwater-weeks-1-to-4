@@ -1,0 +1,9 @@
+{% extends "base.html" %}{% import "parts.html" as ui %}
+{% block title %}Letters{% endblock %}
+{% block main %}
+<div class="head"><h1>Letters</h1><p>{{ rows|length }} written</p><a class="btn second" href="{{ home }}">Back to the list</a></div>
+{% if rows %}<div class="card scroll"><table><thead><tr><th>Donor</th><th>Reason</th><th>Status</th><th>Last changed by</th><th class="n">Rating</th><th>Notes</th><th></th></tr></thead><tbody>
+{% for r in rows %}<tr><td>{{ ui.person(r.donor_id, r.name) }}</td><td>{{ r.reason|label }}</td><td>{{ r.status|label }}</td><td>{{ r.staff or "–" }}</td><td class="n">{{ r.rating or "–" }}</td>
+<td>{% if r.rejected_why %}{{ r.rejected_why }}{% elif r.sent_by %}By {{ r.sent_by }}, {{ r.sent_on|day }}{% endif %}{% if r.feedback %}<div class="soft">{{ r.feedback }}</div>{% endif %}</td><td><a href="{{ home }}letters/{{ r.id }}">Open</a></td></tr>{% endfor %}
+</tbody></table></div>{% else %}<p class="empty">No letters yet. Draft one from the follow-up list.</p>{% endif %}
+{% endblock %}

@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block title %}Who's using it{% endblock %}
+{% macro num(v, share=False, places=1) %}{% if v is none %}–{% elif share %}{{ "%.0f%%"|format(v * 100) }}{% elif v is number and v is not integer %}{{ ("%." ~ places ~ "f")|format(v) }}{% else %}{{ v }}{% endif %}{% endmacro %}
+{% block main %}
+<div class="head"><h1>Who's using it</h1><p>{% if source == "crm" %}This CRM, since the log was added{% else %}Staff trial, 4 to 15 January 2027{% endif %}</p>
+{% if source == "crm" %}<a class="btn second" href="?source=trial">Show the trial</a>{% else %}<a class="btn second" href="?source=crm">Show this CRM</a>{% endif %}</div>
+{% if t.values()|select("none")|list %}<p class="notice warn">Some figures are missing. A dash means adoption.py doesn't work it out yet, or there is nothing to count.</p>{% endif %}
+<div class="grid">
+<section class="card c3"><h2>People who opened it</h2><span class="big">{{ num(t.opened) }}</span></section>
+<section class="card c3"><h2>Letters sent</h2><span class="big">{{ num(t.sent) }}</span><p>of {{ num(t.written) }} written. {{ num(t.rejected) }} rejected, {{ num(t.waiting) }} waiting</p></section>
+<section class="card c3"><h2>Usefulness, out of 5</h2><span class="big">{{ num(t.average_rating) }}</span><p>from {{ num(t.rated) }} letters rated</p></section>
+<section class="card c3"><h2>Thanked within two weeks</h2><span class="big">{{ num(t.thanked_in_two_weeks, True) }}</span><p>of the thank-yous sent</p></section>
+<section class="card c7"><h2>Using it, by week</h2>{% if using %}<div class="scroll"><table><thead><tr><th>Person</th>{% for w in weeks %}<th>From {{ w|day }}</th>{% endfor %}</tr></thead><tbody>
+{% for name, ticks in using.items() %}<tr><td>{{ name }}</td>{% for u in ticks %}<td>{% if u is none %}–{% elif u %}<strong>Yes</strong>{% else %}No{% endif %}</td>{% endfor %}</tr>{% endfor %}
+</tbody></table></div><p>By the definition in is_using().</p>{% else %}<p>Nothing in the log yet. Add log.add() to the follow-up page, then use it.</p>{% endif %}</section>
+<section class="card c5"><h2>What happened to letters</h2><dl class="small"><div><dt>Changed before sending</dt><dd>{{ num(t.edited_share, True) }}</dd></div><div><dt>Rejected</dt><dd>{{ num(t.rejected_share, True) }}</dd></div></dl></section>
+<section class="card c12 scroll"><h2>Each person</h2>{% if people %}<table><thead><tr><th>Person</th><th class="n">Days active</th><th class="n">Decided</th><th class="n">Sent</th><th class="n">Changed first</th><th class="n">Rejected</th><th class="n">Rating</th><th>Last decision</th>{% for x in extra %}<th class="n">{{ x|label }}</th>{% endfor %}</tr></thead><tbody>
+{% for p in people %}<tr><td>{{ p.name }}</td><td class="n">{{ num(p.days_active) }}</td><td class="n">{{ num(p.decided) }}</td><td class="n">{{ num(p.sent) }}</td><td class="n">{{ num(p.edited) }}</td><td class="n">{{ num(p.rejected) }}</td><td class="n">{{ num(p.average_rating) }}</td><td>{{ p.last_decided|day if p.last_decided else "–" }}</td>{% for x in extra %}<td class="n">{{ num(p.more.get(x)) }}</td>{% endfor %}</tr>{% endfor %}
+</tbody></table>{% else %}<p>adoption() doesn't return any people yet.</p>{% endif %}</section>
+<section class="card c12"><h2>What staff said</h2>{% if said %}<div class="scroll"><table><thead><tr><th>Person</th><th>Letter</th><th>Result</th><th class="n">Rating</th><th>Comment</th></tr></thead><tbody>
+{% for x in said %}<tr><td>{{ x.staff }}</td><td>{{ x.reason|label }}</td><td>{{ x.status|label }}</td><td class="n">{{ x.rating or "–" }}</td><td>{{ x.feedback or x.rejected_why }}</td></tr>{% endfor %}
+</tbody></table></div>{% else %}<p>No comments yet.</p>{% endif %}</section>
+</div>
+{% endblock %}

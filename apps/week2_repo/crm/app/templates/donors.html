@@ -1,0 +1,27 @@
+{% extends "base.html" %}{% import "parts.html" as ui %}
+{% block title %}Donors{% endblock %}
+{% macro opt(value, text, current) %}<option value="{{ value }}"{% if value == current %} selected{% endif %}>{{ text }}</option>{% endmacro %}
+{% block main %}
+<div class="head"><h1>Donors</h1><p>{{ "{:,}".format(total) }} {{ "record" if total == 1 else "records" }}</p>{% if editing %}<a class="btn" href="/donors/new">Add donor</a>{% endif %}</div>
+<form class="filters" method="get" action="/donors">
+  <label class="grow">Search<input name="q" value="{{ f.q }}" placeholder="Name, email, city or donor ID"></label>
+  <label>Owner<select name="owner">{{ opt("", "Anyone", f.owner) }}{% for s in staff if s.donors %}{{ opt(s.id, s.name, f.owner) }}{% endfor %}{{ opt("none", "Unassigned", f.owner) }}</select></label>
+  <label>Type<select name="kind">{{ opt("", "All types", f.kind) }}{% for k in ["individual", "foundation", "church", "corporate", "daf"] %}{{ opt(k, k|label, f.kind) }}{% endfor %}</select></label>
+  <label>Show<select name="flag">{{ opt("", "Everyone", f.flag) }}{{ opt("dnc", "Do not contact", f.flag) }}{{ opt("optout", "Email opt-out", f.flag) }}{{ opt("sponsor", "Child sponsors", f.flag) }}{{ opt("personal", "Personal care", f.flag) }}{{ opt("close", "Close care", f.flag) }}</select></label>
+  <label>Sort<select name="sort">{{ opt("name", "Name", f.sort) }}{{ opt("received", "Total received", f.sort) }}{{ opt("recent", "Latest gift", f.sort) }}</select></label>
+  <button>Apply</button>{% if f.q or f.owner or f.kind or f.flag %}<a href="/donors">Clear</a>{% endif %}
+</form>
+{% if rows %}
+<div class="card scroll"><table>
+<thead><tr><th>Donor</th><th>Type</th><th>City</th><th>Owner</th><th class="n">Total received</th><th>Latest gift</th></tr></thead>
+<tbody>{% for d in rows %}
+<tr><td><span class="person">{{ ui.avatar(d.name) }}<span><a href="/donors/{{ d.id }}">{{ d.name }}</a> <small>{{ d.id }}</small></span></span>
+{% if d.do_not_contact %}<span class="pill bad">Do not contact</span>{% endif %}{% if d.email_opt_out %}<span class="pill warn">Email opt-out</span>{% endif %}</td>
+<td>{{ d.donor_type|label }}</td><td>{{ d.city or "–" }}</td><td>{{ d.owner or "Unassigned" }}</td>
+<td class="n">{{ d.received|money }}</td><td>{{ d.last_gift|day }}</td></tr>
+{% endfor %}</tbody></table></div>
+{% if pages > 1 %}<nav class="pager" aria-label="Pages">
+{% if page > 1 %}<a href="{{ link(page - 1) }}">Previous</a>{% endif %}<span>Page {{ page }} of {{ pages }}</span>
+{% if page < pages %}<a href="{{ link(page + 1) }}">Next</a>{% endif %}</nav>{% endif %}
+{% else %}<p class="empty">No donors match. Try fewer filters or a shorter search.</p>{% endif %}
+{% endblock %}

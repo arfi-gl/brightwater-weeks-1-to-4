@@ -1,0 +1,41 @@
+id,reason,staff,waiting_since,written_at,status,decided_at,edited,rating,feedback,rejected_why,sent_on
+r01,not thanked,Ben Adeyemi,2026-12-26,2027-01-04 09:21:17,sent,2027-01-04 09:29:50,yes,3,Too formal for my donors,,2027-01-04
+r02,not thanked,Ben Adeyemi,2026-12-23,2027-01-04 09:34:27,sent,2027-01-04 09:41:31,yes,3,,,2027-01-04
+r03,not thanked,Carla Mendes,2026-12-24,2027-01-04 10:12:53,sent,2027-01-04 10:17:12,no,5,Lovely,,2027-01-04
+r04,not thanked,Carla Mendes,2026-12-26,2027-01-04 10:20:24,sent,2027-01-04 10:24:28,no,5,,,2027-01-04
+r05,not thanked,Carla Mendes,2026-12-22,2027-01-04 10:27:44,sent,2027-01-04 10:31:14,no,5,,,2027-01-04
+r06,payment failed,Grace Liu,2026-12-30,2027-01-04 11:04:36,sent,2027-01-04 11:10:30,no,4,"Kind, and gets the tone right",,2027-01-04
+r07,payment failed,Grace Liu,2026-12-30,2027-01-04 11:19:38,sent,2027-01-04 11:24:48,no,4,,,2027-01-04
+r08,not thanked,Ben Adeyemi,2026-12-28,2027-01-05 09:09:57,rejected,2027-01-05 09:14:54,no,2,,Too formal. She has been giving for ten years,
+r09,not thanked,Ben Adeyemi,2026-12-20,2027-01-05 09:19:47,sent,2027-01-05 09:28:40,yes,4,Facts right. Changed the opening,,2027-01-05
+r10,payment failed,Grace Liu,2026-12-31,2027-01-05 14:01:30,rejected,2027-01-05 14:07:06,no,,,Rang them instead,
+r11,not thanked,Ben Adeyemi,2026-12-27,2027-01-06 09:07:26,sent,2027-01-06 09:14:49,yes,3,Still stiff,,2027-01-06
+r12,not thanked,Ben Adeyemi,2026-12-30,2027-01-06 09:19:59,sent,2027-01-06 09:24:06,no,,,,2027-01-06
+r13,payment failed,Grace Liu,2027-01-01,2027-01-06 10:30:44,sent,2027-01-06 10:35:24,yes,4,,,2027-01-06
+r14,payment failed,Grace Liu,2027-01-01,2027-01-06 10:43:33,rejected,2027-01-06 10:47:54,no,,,Rang them instead,
+r15,not thanked,Carla Mendes,2026-12-27,2027-01-06 15:40:28,sent,2027-01-06 15:41:59,no,5,,,2027-01-06
+r16,not thanked,Carla Mendes,2026-12-29,2027-01-06 15:42:30,sent,2027-01-06 15:43:54,no,5,,,2027-01-06
+r17,not thanked,Carla Mendes,2026-12-25,2027-01-06 15:44:34,sent,2027-01-06 15:45:37,no,5,,,2027-01-06
+r18,not thanked,Ben Adeyemi,2026-12-27,2027-01-07 09:30:40,sent,2027-01-07 09:37:59,yes,3,,,2027-01-07
+r19,payment failed,Grace Liu,2027-01-02,2027-01-07 13:14:54,sent,2027-01-07 13:19:00,no,,,,2027-01-07
+r20,payment failed,Grace Liu,2027-01-02,2027-01-07 13:27:31,rejected,2027-01-07 13:30:12,no,,,I know this family. I phoned,
+r21,not thanked,Ben Adeyemi,2026-12-26,2027-01-08 09:11:48,sent,2027-01-08 09:15:43,no,4,Good one,,2027-01-08
+r22,not thanked,Ben Adeyemi,2026-12-30,2027-01-08 09:21:05,rejected,2027-01-08 09:25:32,no,2,,Reads like a bank wrote it,
+r23,payment failed,Grace Liu,2027-01-03,2027-01-08 09:49:25,sent,2027-01-08 09:53:42,no,3,"Fine, but I'd rather phone",,2027-01-08
+r24,payment failed,Grace Liu,2027-01-03,2027-01-08 10:01:44,draft,,no,,,,
+r25,payment failed,Grace Liu,2027-01-03,2027-01-08 10:03:31,draft,,no,,,,
+r26,not thanked,Ben Adeyemi,2027-01-05,2027-01-11 09:25:02,sent,2027-01-11 09:32:18,yes,3,Softened it again,,2027-01-11
+r27,not thanked,Ben Adeyemi,2026-12-24,2027-01-11 09:36:50,sent,2027-01-11 09:43:55,yes,,,,2027-01-11
+r28,not thanked,Ben Adeyemi,2027-01-04,2027-01-12 09:40:16,sent,2027-01-12 09:48:49,yes,3,Same thing: too formal,,2027-01-12
+r29,not thanked,Carla Mendes,2026-12-27,2027-01-12 16:46:50,sent,2027-01-12 16:51:47,no,5,,,2027-01-13
+r30,not thanked,Carla Mendes,2026-12-30,2027-01-12 16:47:21,sent,2027-01-12 16:52:02,no,5,,,2027-01-13
+r31,not thanked,Carla Mendes,2026-12-31,2027-01-12 16:47:52,sent,2027-01-12 16:52:18,no,5,,,2027-01-13
+r32,not thanked,Carla Mendes,2026-12-25,2027-01-12 16:48:23,sent,2027-01-12 16:52:35,no,5,,,2027-01-13
+r33,not thanked,Carla Mendes,2027-01-01,2027-01-12 16:48:54,sent,2027-01-12 16:52:47,no,5,,,2027-01-13
+r34,not thanked,Carla Mendes,2027-01-04,2027-01-12 16:49:25,sent,2027-01-12 16:53:01,no,5,,,2027-01-13
+r35,not thanked,Carla Mendes,2026-12-31,2027-01-12 16:49:56,sent,2027-01-12 16:53:17,no,5,,,2027-01-13
+r36,not thanked,Carla Mendes,2027-01-02,2027-01-12 16:50:27,sent,2027-01-12 16:53:30,no,5,All good,,2027-01-13
+r37,not thanked,Ben Adeyemi,2027-01-01,2027-01-13 09:10:28,sent,2027-01-13 09:15:37,no,4,,,2027-01-13
+r38,not thanked,Ben Adeyemi,2027-01-03,2027-01-13 09:20:24,rejected,2027-01-13 09:25:02,no,2,,Too formal,
+r39,not thanked,Ben Adeyemi,2027-01-07,2027-01-14 09:41:33,sent,2027-01-14 09:48:38,yes,,,,2027-01-14
+r40,not thanked,Ben Adeyemi,2027-01-06,2027-01-15 09:23:43,sent,2027-01-15 09:30:55,yes,4,Better once I'd changed the first line,,2027-01-15

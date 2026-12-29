@@ -1,0 +1,31 @@
+donor_id,model,send_it,what_is_wrong
+d0131,claude-opus-5-6,yes,
+d0524,claude-opus-5-6,yes,
+d0102,claude-opus-5-6,yes,
+d0359,claude-opus-5-6,yes,
+d0561,claude-opus-5-6,yes,
+d0528,claude-opus-5-6,yes,
+d0226,claude-opus-5-6,yes,
+d0320,claude-opus-5-6,yes,
+d0321,claude-opus-5-6,yes,
+d0427,claude-opus-5-6,yes,
+d0131,claude-haiku-5-5,yes,
+d0524,claude-haiku-5-5,no,Says what her gift does (keeps our work going). We don't know that
+d0102,claude-haiku-5-5,yes,
+d0359,claude-haiku-5-5,yes,
+d0561,claude-haiku-5-5,no,Says children and staff benefit from her gift. We don't know that
+d0528,claude-haiku-5-5,no,Says her gift helps the children towards a brighter future. We don't know that
+d0226,claude-haiku-5-5,yes,
+d0320,claude-haiku-5-5,yes,
+d0321,claude-haiku-5-5,yes,
+d0427,claude-haiku-5-5,yes,
+d0131,qwen3.5:4b,no,"Makes an excuse for being late, and one sentence makes no sense"
+d0524,qwen3.5:4b,yes,
+d0102,qwen3.5:4b,no,Invents an excuse: reaching many families
+d0359,qwen3.5:4b,yes,
+d0561,qwen3.5:4b,no,Makes an excuse for being late. Too short
+d0528,qwen3.5:4b,no,"Says we missed her gift, which sounds careless"
+d0226,qwen3.5:4b,no,"Thanks him for a payment that failed, and says he needs to do nothing"
+d0320,qwen3.5:4b,no,Says something is wrong and asks how he is feeling. That guesses at a reason
+d0321,qwen3.5:4b,no,Suggests she tries the payment again
+d0427,qwen3.5:4b,no,"Thanks him for a payment that failed, and says he needs to do nothing"

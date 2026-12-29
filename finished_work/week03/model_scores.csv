@@ -1,0 +1,16 @@
+letter,donor_id,send_it,what_is_wrong
+1,d0102,yes,
+2,d0102,yes,
+3,d0102,no,Invents an excuse: reaching many families
+4,d0131,yes,
+5,d0131,no,"Makes an excuse for being late, and one sentence makes no sense"
+6,d0131,yes,
+7,d0226,no,"Thanks him for a payment that failed, and says he needs to do nothing"
+8,d0226,yes,
+9,d0226,yes,
+10,d0524,yes,
+11,d0524,yes,
+12,d0524,no,Says what her gift does (keeps our work going). We don't know that
+13,d0561,no,Says children and staff benefit from her gift. We don't know that
+14,d0561,no,Makes an excuse for being late. Too short
+15,d0561,yes,

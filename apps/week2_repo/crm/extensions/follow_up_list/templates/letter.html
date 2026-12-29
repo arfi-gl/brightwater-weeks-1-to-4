@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}Letter to {{ d.name }}{% endblock %}
+{% block main %}
+<div class="head"><h1>Letter to <a href="/donors/{{ d.id }}">{{ d.name }}</a></h1><span class="chip">{{ letter.status|label }}</span><a class="btn second" href="{{ home }}">Back to the list</a></div>
+{% if problems %}<div class="notice bad" role="alert"><strong>This can't go ahead.</strong>{% for p in problems %}<div>{{ p }}</div>{% endfor %}</div>{% endif %}
+{% if letter.rejected_why %}<p class="notice warn"><strong>Rejected.</strong> {{ letter.rejected_why }}</p>{% endif %}
+{% if letter.second_try %}<p class="notice warn"><strong>This is the AI's second try.</strong> Your checks stopped the first one: {{ letter.second_try }}</p>{% endif %}
+<div class="grid"><section class="card c7"><h2>Letter</h2>
+{% if letter.status in ("draft", "approved") %}<form method="post" action="{{ home }}letters/{{ letter.id }}/save"><textarea name="text" rows="18" maxlength="6000" aria-label="Letter">{{ letter.text }}</textarea><p><button class="second">Save changes</button> {% if letter.status == "approved" %}Saving sends it back for approval.{% endif %}</p></form>
+{% else %}<pre>{{ letter.text }}</pre>{% endif %}</section>
+<div class="c5"><section class="card"><h2>Facts it was given</h2><dl class="small">{% for k, v in letter.facts.items() %}<div><dt>{{ k|label }}</dt><dd>{{ v }}</dd></div>{% endfor %}</dl><p>Reason: {{ letter.reason }}</p>{% if letter.rating or letter.feedback %}<p>{% if letter.rating %}Rated {{ letter.rating }} of 5. {% endif %}{{ letter.feedback or "" }}</p>{% endif %}</section>
+{% if letter.status == "draft" %}<section class="card gap"><h2>Decide</h2><form class="edit" method="post" action="{{ home }}letters/{{ letter.id }}/approve"><label>How useful was this letter?<select name="rating"><option value="">No answer</option><option value="5">5: sent it as it was</option><option value="4">4</option><option value="3">3: needed some work</option><option value="2">2</option><option value="1">1: no use</option></select></label><label>Anything to add? (optional)<input name="feedback" maxlength="1000"></label><div><button>Approve</button></div></form></section>{% endif %}
+{% if letter.status == "approved" %}<section class="card gap"><h2>Send it yourself, then mark it here</h2><form class="acts" method="post" action="{{ home }}letters/{{ letter.id }}/sent"><button name="how" value="email">Sent by email</button><button name="how" value="post">Sent by post</button></form></section>{% endif %}
+{% if letter.status in ("draft", "approved") %}<section class="card gap"><h2>Or reject it</h2><form class="edit" method="post" action="{{ home }}letters/{{ letter.id }}/reject"><label>Reason<input name="why" required maxlength="500"></label><label>How useful was this letter?<select name="rating"><option value="">No answer</option><option value="5">5: sent it as it was</option><option value="4">4</option><option value="3">3: needed some work</option><option value="2">2</option><option value="1">1: no use</option></select></label><div><button class="second">Reject</button></div></form></section>{% endif %}
+</div></div>
+{% endblock %}

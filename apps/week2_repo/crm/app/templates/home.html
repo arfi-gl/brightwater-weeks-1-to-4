@@ -1,0 +1,15 @@
+{% extends "base.html" %}{% import "parts.html" as ui %}
+{% block main %}
+<div class="head"><h1>Home</h1><p>1 January to 30 November 2026</p></div>
+<div class="grid">
+  <div class="card c3"><p>Received this year</p><strong class="big">{{ h.received|dollars }}</strong><p>{{ ui.delta(up) }} on this time last year</p></div>
+  <div class="card c3"><p>Donors who gave</p><strong class="big">{{ h.gave }}</strong><p>{{ ui.delta(up_donors) }} on this time last year</p></div>
+  <div class="card c3"><p>First-time donors</p><strong class="big">{{ h.new }}</strong><p>this year</p></div>
+  <div class="card c3"><p>Open pipeline</p><strong class="big">{{ h.pipeline.t|dollars }}</strong><p>{{ h.pipeline.n }} planned requests</p></div>
+  <section class="card c6"><h2>Money received by month</h2>{{ money_chart }}</section>
+  <section class="card c6"><h2>New donors by month</h2>{{ new_chart }}</section>
+  <section class="card c7"><h2>Latest gifts</h2><div class="scroll"><table><tr><th>Date</th><th>Donor</th><th>Fund</th><th class="n">Amount</th></tr>
+  {% for g in h.latest %}<tr><td>{{ g.gift_date|day }}</td><td>{{ ui.person(g.donor_id, g.name) }}</td><td>{{ g.fund|label }}</td><td class="n">{{ g.amount|dollars }}</td></tr>{% endfor %}</table></div></section>
+  <section class="card c5"><h2>How donors found us</h2>{{ source_chart }}</section>
+</div>
+{% endblock %}

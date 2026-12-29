@@ -1,0 +1,6 @@
+{% extends "base.html" %}
+{% block title %}Extension not loaded{% endblock %}
+{% block main %}
+<div class="head"><h1>This extension could not load</h1></div>
+<section class="card"><p>The rest of the CRM still works. Fix the error in <strong>extensions/{{ name }}</strong>, then restart.</p><pre>{{ why }}</pre></section>
+{% endblock %}

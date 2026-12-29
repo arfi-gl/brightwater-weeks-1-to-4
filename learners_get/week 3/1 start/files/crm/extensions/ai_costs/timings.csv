@@ -1,0 +1,25 @@
+id,date,staff,how,letter,started,finished,result,note
+t01,2026-12-07,Grace,by hand,payment failed,09:10,09:24,sent,
+t02,2026-12-07,Ben,by hand,thank-you,09:30,09:46,sent,Looked up the gift first
+t03,2026-12-07,Ben,by hand,thank-you,09:50,10:02,sent,
+t04,2026-12-07,Carla,by hand,thank-you,10:15,10:33,sent,Large gift
+t05,2026-12-07,Grace,by hand,payment failed,11:05,11:20,sent,
+t06,2026-12-07,Ben,by hand,thank-you,11:52,13:05,sent,Lunch in the middle
+t07,2026-12-08,Grace,by hand,payment failed,09:20,09:31,sent,
+t08,2026-12-08,Carla,by hand,thank-you,10:40,,sent,Phone rang. Forgot to write down the end
+t09,2026-12-08,Ben,by hand,thank-you,14:03,14:20,sent,
+t10,2026-12-08,Carla,by hand,thank-you,15:10,15:23,sent,
+t11,2026-12-09,Ben,with the page,thank-you,09:05,09:09,sent,
+t12,2026-12-09,Ben,with the page,thank-you,09:09,09:14,sent,
+t13,2026-12-09,Carla,with the page,thank-you,09:40,09:46,sent,Added a line of my own
+t14,2026-12-09,Ben,with the page,thank-you,10:02,10:05,rejected,Said what the gift paid for
+t15,2026-12-09,Ben,with the page,thank-you,10:05,10:08,sent,Second try
+t16,2026-12-10,Grace,with the page,payment failed,09:15,09:20,sent,
+t17,2026-12-10,Grace,with the page,payment failed,09:20,09:24,sent,
+t18,2026-12-10,Grace,with the page,payment failed,09:24,09:31,sent,Read it three times
+t19,2026-12-10,Carla,with the page,thank-you,11:00,11:05,sent,
+t20,2026-12-10,Carla,with the page,thank-you,11:05,11:09,sent,
+t21,2026-12-11,Grace,with the page,payment failed,09:30,09:34,rejected,Too cheerful
+t22,2026-12-11,Grace,with the page,payment failed,09:34,09:40,sent,
+t23,2026-12-11,Ben,with the page,thank-you,14:10,14:15,sent,
+t24,2026-12-11,Ben,with the page,thank-you,14:15,14:20,sent,

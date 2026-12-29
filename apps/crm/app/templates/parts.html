@@ -1,0 +1,3 @@
+{% macro avatar(name, big=False) %}<span class="av h{{ name|hue }}{% if big %} xl{% endif %}" aria-hidden="true">{{ name|initials }}</span>{% endmacro %}
+{% macro person(id, name) %}<span class="person">{{ avatar(name) }}<a href="/donors/{{ id }}">{{ name }}</a></span>{% endmacro %}
+{% macro delta(p) %}{% if p is not none %}<span class="delta{% if p < 0 %} down{% endif %}">{{ "↓" if p < 0 else "↑" }} {{ p|abs }}%</span>{% endif %}{% endmacro %}

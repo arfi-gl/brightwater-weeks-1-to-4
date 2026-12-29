@@ -1,0 +1,72 @@
+{% extends "base.html" %}
+{% block title %}{{ d.name }}{% endblock %}
+{% import "parts.html" as ui %}
+{% macro bin(table, id, what) %}<form method="post" action="/delete/{{ table }}/{{ id }}"><button class="quiet" aria-label="Delete this {{ what }}">Delete</button></form>{% endmacro %}
+{% block main %}
+<div class="head">{{ ui.avatar(d.name, True) }}<div><h1>{{ d.name }}</h1><p>{{ d.id }} · {{ d.donor_type|label }}</p></div>
+<span class="chip">{{ d.care_level|label }} care</span>{% if d.is_sponsor %}<span class="chip">Child sponsor</span>{% endif %}</div>
+{% if editing %}<div class="acts bar2"><a class="btn" href="/donors/{{ d.id }}/contact">Log a contact</a><a class="btn second" href="/donors/{{ d.id }}/gift">Add gift</a><a class="btn second" href="/donors/{{ d.id }}/task">Add task</a><a class="btn second" href="/donors/{{ d.id }}/edit">Edit details</a></div>{% endif %}
+{% if d.do_not_contact %}<p class="notice bad"><strong>Do not contact.</strong> This donor has asked not to be contacted.</p>{% endif %}
+{% if d.email_opt_out %}<p class="notice warn"><strong>Email opt-out.</strong> Do not email this donor.</p>{% endif %}
+<section class="card"><h2>Giving</h2><dl class="strip">
+  <div><dt>Total received</dt><dd>{{ d.received|money }}</dd><dd class="soft">{{ d.gifts }} gift{{ "" if d.gifts == 1 else "s" }}</dd></div>
+{% if giving %}  <div><dt>This year</dt><dd>{{ giving.this_year|money }}</dd></div>
+  <div><dt>Same point last year</dt><dd>{{ giving.last_year|money }}</dd></div>
+{% for title, g in [("Largest gift", giving.largest), ("First gift", giving.first), ("Latest gift", giving.latest)] %}  <div><dt>{{ title }}</dt><dd>{{ g.amount|money }}</dd><dd class="soft">{{ g.gift_date|day }}</dd></div>
+{% endfor %}{% endif %}</dl></section>
+{% if editing %}<section class="card"><h2>Relationship</h2><dl class="strip small">
+  <div><dt>Last personal contact</dt>{% if bond.personal %}<dd>{{ bond.personal.days }} days ago</dd><dd class="soft">{{ bond.personal.contact_type|label }}, {{ bond.personal.contact_date|day }}</dd>{% else %}<dd>None on record</dd>{% endif %}</div>
+  <div><dt>Contact at least every</dt><dd>{{ d.contact_every_days }} days</dd></div>
+  <div><dt>Last attempt</dt>{% if bond.attempt %}<dd>{{ bond.attempt.contact_date|day }}</dd><dd class="soft">{{ bond.attempt.notes or "" }}</dd>{% else %}<dd>None on record</dd>{% endif %}</div>
+  <div><dt>Next task</dt>{% if bond.task %}<dd>{{ bond.task.description }}</dd><dd class="soft">Due {{ bond.task.due_date|day }}</dd>{% else %}<dd>None</dd>{% endif %}</div>
+</dl></section>{% endif %}
+<section class="card"><h2>Last two years</h2>{{ timeline }}</section>
+<section class="card"><h2>Details</h2><dl class="strip small">
+  <div><dt>Looked after by</dt><dd>{{ d.owner or "Unassigned" }}</dd></div>
+  <div><dt>Contact at least every</dt><dd>{{ d.contact_every_days }} days</dd></div>
+  <div><dt>Found us through</dt><dd>{{ d.source or "Not recorded" }}</dd></div>
+  <div><dt>Email</dt><dd>{{ d.email or "–" }}</dd></div>
+  <div><dt>Location</dt><dd>{{ [d.city, d.state]|select|join(", ") or "–" }}</dd></div>
+  <div><dt>Record created</dt><dd>{{ d.created_at|day }}</dd></div>
+</dl></section>
+
+{% if d.plans %}<section class="card"><h2>Monthly giving</h2><div class="scroll"><table>
+<thead><tr><th>Plan</th><th class="n">Amount</th><th>Status</th><th>Started</th><th>Last failed payment</th></tr></thead><tbody>
+{% for p in d.plans %}<tr><td>{{ p.id }}</td><td class="n">{{ p.amount|money }}</td><td>{{ p.status|label }}</td><td>{{ p.started_on|day }}</td><td>{{ p.last_failed_on|day }}</td></tr>{% endfor %}
+</tbody></table></div></section>{% endif %}
+
+<section class="card"><h2>Gifts</h2>
+{% if d.gift_rows %}<div class="scroll tall"><table>
+<thead><tr><th>Date</th><th class="n">Amount</th><th>Status</th><th>Fund</th><th>Channel</th><th>Thank-you sent</th><th>Notes</th>{% if editing %}<th></th>{% endif %}</tr></thead><tbody>
+{% for g in d.gift_rows %}<tr id="{{ g.id }}"><td>{{ g.gift_date|day }}</td><td class="n">{{ g.amount|money }}</td><td>{{ g.status|label }}</td>
+<td>{{ g.fund|label }}</td><td>{{ g.channel|label }}</td>
+<td>{% if g.recurring_plan_id %}Annual statement{% else %}{{ g.thank_you_sent_on|day }}{% endif %}</td>
+<td>{% if g.advisor_id %}Recommended by <a href="/donors/{{ g.advisor_id }}">{{ g.advisor }}</a>{% else %}{{ g.notes or "" }}{% endif %}</td>{% if editing %}<td class="acts"><a href="/gifts/{{ g.id }}/edit">Edit</a>{{ bin("gifts", g.id, "gift") }}</td>{% endif %}</tr>{% endfor %}
+</tbody></table></div>{% else %}<p class="empty">No gifts on this record.</p>{% endif %}</section>
+
+{% if d.credits %}<section class="card"><h2>Linked credits</h2>
+<div class="scroll"><table><thead><tr><th>Date</th><th class="n">Amount</th><th>Received from</th><th>Reason</th></tr></thead><tbody>
+{% for c in d.credits %}<tr><td>{{ c.gift_date|day }}</td><td class="n">{{ c.amount|money }}</td><td><a href="/donors/{{ c.from_id }}#{{ c.gift_id }}">{{ c.from_name }}</a></td><td>{{ c.reason }}</td></tr>{% endfor %}
+</tbody></table></div></section>{% endif %}
+
+<section class="card"><h2>Contact history</h2>
+{% if d.contact_rows %}<div class="scroll tall"><table>
+<thead><tr><th>Date</th><th>Type</th><th>Logged by</th><th>Campaign</th><th>Notes</th>{% if editing %}<th></th>{% endif %}</tr></thead><tbody>
+{% for c in d.contact_rows %}<tr><td>{{ c.contact_date|day }}</td><td>{{ c.contact_type|label }}</td><td>{{ c.staff or "–" }}</td><td>{{ c.campaign or "" }}</td><td>{{ c.notes or "" }}</td>{% if editing %}<td>{{ bin("contacts", c.id, "contact") }}</td>{% endif %}</tr>{% endfor %}
+</tbody></table></div>{% else %}<p class="empty">No contact logged.</p>{% endif %}</section>
+
+<section class="card"><h2>Looked after by</h2>
+{% if d.owners %}<div class="scroll"><table><thead><tr><th>Owner</th><th>From</th><th>To</th></tr></thead><tbody>
+{% for o in d.owners %}<tr><td>{{ o.staff }}{% if not o.active %} <small>left {{ o.left_on|day }}</small>{% endif %}</td><td>{{ o.start_date|day }}</td><td>{{ o.end_date|day if o.end_date else "Current" }}</td></tr>{% endfor %}
+</tbody></table></div>{% else %}<p class="empty">Never assigned to a member of staff.</p>{% endif %}</section>
+
+{% if d.asks %}<section class="card"><h2>Planned requests</h2><div class="scroll"><table>
+<thead><tr><th>Expected</th><th class="n">Amount</th><th>Stage</th><th>Next action</th><th class="n">Probability</th><th>Owner</th></tr></thead><tbody>
+{% for a in d.asks %}<tr><td>{{ a.expected_date|day }}</td><td class="n">{{ a.amount|money }}</td><td>{{ a.stage|label }}</td><td>{{ a.next_action }}</td><td class="n">{{ "{:.0%}".format(a.probability) }}</td><td>{{ a.staff or "–" }}</td></tr>{% endfor %}
+</tbody></table></div></section>{% endif %}
+
+{% if d.tasks %}<section class="card"><h2>Tasks</h2><div class="scroll"><table>
+<thead><tr><th>Due</th><th>Task</th><th>Status</th><th>Assigned to</th></tr></thead><tbody>
+{% for t in d.tasks %}<tr><td>{{ t.due_date|day }}</td><td>{{ t.description }}</td><td>{{ t.status|label }}</td><td>{{ t.staff or "–" }}</td></tr>{% endfor %}
+</tbody></table></div></section>{% endif %}
+{% endblock %}

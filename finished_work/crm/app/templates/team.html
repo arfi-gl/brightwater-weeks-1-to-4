@@ -1,0 +1,11 @@
+{% extends "base.html" %}{% import "parts.html" as ui %}
+{% block title %}Team{% endblock %}
+{% block main %}
+<div class="head"><h1>Team</h1></div>
+<div class="grid">
+<section class="card c6"><h2>Donors each person looks after</h2>{{ owner_chart }}</section>
+<section class="card c6"><h2>Received this year from those donors</h2>{{ money_chart }}</section>
+<div class="card c12 scroll"><table><tr><th>Name</th><th>Role</th><th>Status</th><th class="n">Donors</th></tr>
+{% for s in staff %}<tr><td><span class="person">{{ ui.avatar(s.name) }}{{ s.name }}</span></td><td>{{ s.role }}</td><td>{% if s.active %}Active{% else %}Left {{ s.left_on|day }}{% endif %}</td>
+<td class="n">{% if s.donors %}<a href="/donors?owner={{ s.id }}">{{ s.donors }}</a>{% else %}0{% endif %}</td></tr>{% endfor %}</table></div></div>
+{% endblock %}

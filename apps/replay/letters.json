@@ -1,0 +1,286 @@
+[
+ {
+  "facts": {
+   "first name": "Charles",
+   "purpose": "say thank you",
+   "signed by": "Carla Mendes",
+   "gifts to thank them for": "$16,500.00 on 8 October 2026"
+  },
+  "text": "Dear Charles,\n\nThank you for your gift of $16,500.00 on 8 October 2026. It was a very generous thing to do, and all of us at Brightwater Children's Trust are grateful.\n\nI am sorry that this letter is reaching you late. Your kindness deserved a much quicker reply.\n\nAs you may know, the Trust runs a children's home in Zambia. It means a great deal to us that you chose to support that work, and we don't take it for granted. Thank you for thinking of us, and for giving so generously.\n\nWith warm thanks and every good wish,\n\nCarla Mendes",
+  "input_tokens": 363,
+  "output_tokens": 238
+ },
+ {
+  "facts": {
+   "first name": "Barbara",
+   "purpose": "say thank you",
+   "signed by": "Carla Mendes",
+   "gifts to thank them for": "$95.00 on 17 October 2026"
+  },
+  "text": "Dear Barbara,\n\nThank you so much for your gift of $95.00 on 17 October 2026. It was a kind and generous thing to do, and all of us at Brightwater Children's Trust are grateful to you.\n\nI am sorry that this letter is reaching you later than it should have. Your kindness deserved a quicker reply, and I want you to know that it was noticed and appreciated.\n\nIt means a great deal to know that people like you are thinking of the children's home in Zambia. Thank you for your support, and for being part of what we do.\n\nWith warmest wishes,\n\nCarla Mendes",
+  "input_tokens": 362,
+  "output_tokens": 188
+ },
+ {
+  "facts": {
+   "first name": "Victor",
+   "purpose": "say thank you",
+   "signed by": "Ben Adeyemi",
+   "gifts to thank them for": "$1,800.00 on 24 September 2026"
+  },
+  "text": "Dear Victor,\n\nThank you for your gift of $1,800.00 on 24 September 2026. It was a generous thing to do, and all of us at Brightwater Children's Trust are grateful for it.\n\nI'm sorry that this letter is reaching you late. You should have heard from us sooner, and I didn't want any more time to go by without telling you how much your kindness is appreciated.\n\nIt means a great deal to know that you are thinking of the children's home in Zambia and that you chose to support it. Thank you for being part of what we do.\n\nWith warm wishes,\n\nBen Adeyemi",
+  "input_tokens": 365,
+  "output_tokens": 189
+ },
+ {
+  "facts": {
+   "first name": "Mary",
+   "purpose": "say thank you",
+   "signed by": "Grace Liu",
+   "gifts to thank them for": "$2,700.00 on 28 October 2026"
+  },
+  "text": "Dear Mary,\n\nThank you so much for your gift of $2,700.00 on 28 October 2026. It was a very generous thing to do, and all of us at Brightwater Children's Trust are grateful to you.\n\nI am sorry that this thank-you is reaching you late. Your kindness deserved a quicker reply.\n\nBrightwater runs a children's home in Zambia, and it means a great deal to know that people like you care about the work we do there. Thank you for thinking of us and for choosing to give so generously.\n\nWith warm thanks and every good wish,\n\nGrace Liu",
+  "input_tokens": 362,
+  "output_tokens": 185
+ },
+ {
+  "facts": {
+   "first name": "Karen",
+   "purpose": "say thank you",
+   "signed by": "Ben Adeyemi",
+   "gifts to thank them for": "$3,000.00 on 17 October 2026"
+  },
+  "text": "Dear Karen,\n\nThank you so much for your gift of $3,000.00 on 17 October 2026. It was a very generous thing to do, and all of us at Brightwater Children's Trust are grateful to you.\n\nI'm sorry that this letter is reaching you later than it should have. Your kindness deserved a prompt reply, and I hope you will accept my warm thanks now.\n\nIt means a great deal to know that you are thinking of the children's home in Zambia and that you chose to support our work. Thank you for your generosity and for being part of Brightwater.\n\nWith warmest wishes,\n\nBen Adeyemi",
+  "input_tokens": 365,
+  "output_tokens": 198
+ },
+ {
+  "facts": {
+   "first name": "Melissa",
+   "purpose": "say thank you",
+   "signed by": "Carla Mendes",
+   "gifts to thank them for": "$300.00 on 17 October 2026"
+  },
+  "text": "Dear Melissa,\n\nThank you so much for your gift of $300.00 on 17 October 2026. It was a kind and generous thing to do, and all of us at Brightwater Children's Trust are very grateful.\n\nI am sorry that this letter is reaching you so late. Your kindness deserved a much quicker reply.\n\nIt means a great deal to know that you are thinking of the children's home in Zambia and that you chose to support it. Thank you for being part of this work with us.\n\nWith warmest thanks and all good wishes,\n\nCarla Mendes",
+  "input_tokens": 362,
+  "output_tokens": 175
+ },
+ {
+  "facts": {
+   "first name": "Caleb",
+   "purpose": "offer help",
+   "signed by": "Grace Liu",
+   "monthly gift": "$45.00",
+   "last payment that didn't go through": "5 November 2026"
+  },
+  "text": "Dear Caleb,\n\nThank you for being a monthly supporter of Brightwater Children's Trust. It means a great deal to us.\n\nI'm writing to let you know, gently, that your monthly gift of $45.00 didn't go through on 5 November 2026. This happens often, so please don't worry about it.\n\nIf you would like to pause your giving, or stop it altogether, that is completely fine. You would have our warm thanks either way.\n\nIf it would help to talk anything through, I'd be very happy to arrange a call at a time that suits you. Just let me know.\n\nWith warm wishes,\n\nGrace Liu",
+  "input_tokens": 366,
+  "output_tokens": 194
+ },
+ {
+  "facts": {
+   "first name": "Samuel",
+   "purpose": "offer help",
+   "signed by": "Grace Liu",
+   "monthly gift": "$90.00",
+   "last payment that didn't go through": "5 November 2026"
+  },
+  "text": "Dear Samuel,\n\nThank you for your kindness in supporting Brightwater Children's Trust with a monthly gift of $90.00. It means a great deal to us.\n\nI'm writing to let you know that your payment on 5 November 2026 didn't go through. This happens often, so please don't feel awkward about it.\n\nIf you would like to pause your monthly gift, or stop it altogether, that is completely fine. We are grateful for the support you have shown.\n\nIf it would help to talk anything through, I would be very glad to arrange a call with you. Just reply to this letter and let me know what time suits you.\n\nWith warm wishes,\n\nGrace Liu",
+  "input_tokens": 366,
+  "output_tokens": 307
+ },
+ {
+  "facts": {
+   "first name": "Esther",
+   "purpose": "offer help",
+   "signed by": "Grace Liu",
+   "monthly gift": "$60.00",
+   "last payment that didn't go through": "5 November 2026"
+  },
+  "text": "Dear Esther,\n\nI'm writing to let you know that your monthly gift of $60.00 to Brightwater Children's Trust didn't go through on 5 November 2026. This happens often, so please don't worry about it.\n\nIf you would like to pause your giving, or stop it altogether, that is completely fine. There is no need to explain, and we would understand entirely.\n\nIf it would help to talk anything through, I would be very glad to arrange a call at a time that suits you. We can go at your pace, and I'm happy to answer any questions you have.\n\nWith warm wishes,\n\nGrace Liu",
+  "input_tokens": 365,
+  "output_tokens": 241
+ },
+ {
+  "facts": {
+   "first name": "John",
+   "purpose": "offer help",
+   "signed by": "Grace Liu",
+   "monthly gift": "$45.00",
+   "last payment that didn't go through": "5 November 2026"
+  },
+  "text": "Dear John,\n\nThank you for the support you give to Brightwater Children's Trust through your monthly gift of $45.00. It means a great deal to all of us here.\n\nI'm writing to let you know, gently, that your payment on 5 November 2026 didn't go through. This happens often, so please don't let it trouble you.\n\nIf you would like to pause your giving, or stop altogether, that is completely fine. We would be just as grateful for the kindness you have already shown.\n\nIf it would help to talk anything through, I'd be very glad to arrange a call at a time that suits you.\n\nWith warm wishes,\n\nGrace Liu",
+  "input_tokens": 363,
+  "output_tokens": 196
+ },
+ {
+  "facts": {
+   "first name": "Isaac",
+   "purpose": "say thank you",
+   "signed by": "Grace Liu",
+   "gifts to thank them for": "$1,800.00 on 8 October 2026"
+  },
+  "text": "Dear Isaac,\n\nThank you so much for your gift of $1,800.00 on 8 October 2026. It was a very generous thing to do, and all of us at Brightwater Children's Trust are grateful to you.\n\nI am sorry that this letter is reaching you later than it should have. Your kindness deserved a quicker reply.\n\nIt means a great deal to know that you are thinking of the children's home in Zambia and that you chose to support it. Thank you for your generosity, and for the care behind it.\n\nWith warm thanks and every good wish,\n\nGrace Liu",
+  "input_tokens": 363,
+  "output_tokens": 238
+ },
+ {
+  "facts": {
+   "first name": "Joseph",
+   "purpose": "say thank you",
+   "signed by": "Ben Adeyemi",
+   "gifts to thank them for": "$1,900.00 on 2 November 2026"
+  },
+  "text": "Dear Joseph,\n\nThank you so much for your gift of $1,900.00 on 2 November 2026. It was a very generous thing to do, and all of us at Brightwater Children's Trust are grateful.\n\nI am sorry that this letter is reaching you late. You should have heard from us sooner.\n\nYour kindness means a great deal to everyone connected with the children's home in Zambia. It is good to know that people like you are thinking of the home and choosing to stand alongside it.\n\nThank you again, Joseph, for your generosity and your care. I send you my very best wishes.\n\nWarmly,\n\nBen Adeyemi",
+  "input_tokens": 363,
+  "output_tokens": 238
+ },
+ {
+  "facts": {
+   "first name": "Sandra",
+   "purpose": "say thank you",
+   "signed by": "Ben Adeyemi",
+   "gifts to thank them for": "$2,800.00 on 23 October 2026"
+  },
+  "text": "Dear Sandra,\n\nThank you so much for your gift of $2,800.00 on 23 October 2026. It was a very generous thing to do, and all of us at Brightwater Children's Trust are grateful to you.\n\nI am sorry that this letter is reaching you so late. Your kindness deserved a much quicker reply.\n\nIt means a great deal to know that you are thinking of the children's home in Zambia and that you chose to support it. Please know that your gift was noticed and truly appreciated.\n\nWith warm thanks and every good wish,\n\nBen Adeyemi",
+  "input_tokens": 363,
+  "output_tokens": 238
+ },
+ {
+  "facts": {
+   "first name": "Joseph",
+   "purpose": "say thank you",
+   "signed by": "Ben Adeyemi",
+   "gifts to thank them for": "$2,000.00 on 6 October 2026"
+  },
+  "text": "Dear Joseph,\n\nThank you so much for your gift of $2,000.00 on 6 October 2026. It was a generous thing to do, and all of us at Brightwater Children's Trust are very grateful to you.\n\nI'm sorry that this letter is reaching you later than it should have. Your kindness deserved a prompt reply, and I hope you will accept our warm thanks now.\n\nIt means a great deal to know that you are thinking of the children's home in Zambia and that you chose to support the Trust. Thank you for your generosity and for the care behind it.\n\nWith warmest wishes,\n\nBen Adeyemi",
+  "input_tokens": 363,
+  "output_tokens": 238
+ },
+ {
+  "facts": {
+   "first name": "Barbara",
+   "purpose": "say thank you",
+   "signed by": "Carla Mendes",
+   "gifts to thank them for": "$3,100.00 on 1 October 2026"
+  },
+  "text": "Dear Barbara,\n\nThank you so much for your gift of $3,100.00 on 1 October 2026. It was a very generous thing to do, and all of us at Brightwater Children's Trust are grateful to you.\n\nI'm sorry that this letter is reaching you later than it should have. Your kindness deserved a prompter reply.\n\nIt means a great deal to know that you are thinking of the children's home in Zambia and that you chose to support it in this way. Thank you for your generosity, and for being part of Brightwater.\n\nWith warmest wishes,\n\nCarla Mendes",
+  "input_tokens": 363,
+  "output_tokens": 238
+ },
+ {
+  "facts": {
+   "first name": "Linda",
+   "purpose": "say thank you",
+   "signed by": "Carla Mendes",
+   "gifts to thank them for": "$4,400.00 on 11 October 2026"
+  },
+  "text": "Dear Linda,\n\nThank you so much for your gift of $4,400.00 on 11 October 2026. It was a very generous thing to do, and all of us at Brightwater Children's Trust are grateful to you.\n\nI am sorry that this letter is reaching you later than it should have. Your kindness deserved a prompt reply, and I want you to know that it was noticed and truly appreciated.\n\nIt means a great deal to have you alongside us and the children's home in Zambia. Thank you for thinking of us, and for your generosity.\n\nWith warmest wishes,\n\nCarla Mendes",
+  "input_tokens": 363,
+  "output_tokens": 238
+ },
+ {
+  "facts": {
+   "first name": "Kimberly",
+   "purpose": "say thank you",
+   "signed by": "Carla Mendes",
+   "gifts to thank them for": "$200.00 on 17 October 2026"
+  },
+  "text": "Dear Kimberly,\n\nThank you so much for your gift of $200.00 on 17 October 2026. It was a kind and generous thing to do, and all of us at Brightwater Children's Trust are grateful to you.\n\nI am sorry that this letter is reaching you so late. Your kindness deserved a much quicker reply.\n\nIt means a great deal to know that you are thinking of the children's home in Zambia and have chosen to stand alongside us. Please know that your support is noticed and truly appreciated by everyone here.\n\nWith warm thanks and every good wish,\n\nCarla Mendes",
+  "input_tokens": 363,
+  "output_tokens": 238
+ },
+ {
+  "facts": {
+   "first name": "Joshua",
+   "purpose": "say thank you",
+   "signed by": "Carla Mendes",
+   "gifts to thank them for": "$175.00 on 17 October 2026"
+  },
+  "text": "Dear Joshua,\n\nThank you for your gift of $175.00 on 17 October 2026. It was a kind and generous thing to do, and all of us at Brightwater Children's Trust are grateful to you.\n\nI am sorry that this letter is reaching you so late. Your kindness deserved a much quicker reply.\n\nAs you know, Brightwater runs a children's home in Zambia. It means a great deal to us that you chose to think of the home and to support it. Please know that your gift was noticed and truly appreciated.\n\nWith warm thanks and every good wish to you,\n\nCarla Mendes",
+  "input_tokens": 363,
+  "output_tokens": 238
+ },
+ {
+  "facts": {
+   "first name": "Timothy",
+   "purpose": "say thank you",
+   "signed by": "Carla Mendes",
+   "gifts to thank them for": "$175.00 on 17 October 2026"
+  },
+  "text": "Dear Timothy,\n\nThank you so much for your gift of $175.00 on 17 October 2026. It was a kind and generous thing to do, and all of us at Brightwater Children's Trust are grateful to you.\n\nI am sorry that this letter is reaching you late. Your kindness deserved a quicker reply, and I want you to know that it was noticed and warmly appreciated.\n\nIt means a great deal to have people like you alongside us as we run our children's home in Zambia. Thank you for thinking of us, and for choosing to give.\n\nWith warm wishes and heartfelt thanks,\n\nCarla Mendes",
+  "input_tokens": 363,
+  "output_tokens": 238
+ },
+ {
+  "facts": {
+   "first name": "Daniel",
+   "purpose": "say thank you",
+   "signed by": "Ben Adeyemi",
+   "gifts to thank them for": "$2,500.00 on 17 October 2026"
+  },
+  "text": "Dear Daniel,\n\nThank you so much for your gift of $2,500.00 on 17 October 2026. It was a generous and thoughtful thing to do, and all of us at Brightwater Children's Trust are very grateful.\n\nI'm sorry that this letter is reaching you later than it should have. Your kindness deserved a prompter reply.\n\nAs you know, the Trust runs a children's home in Zambia. It means a great deal to us that you have chosen to stand alongside that work, and we don't take your support for granted.\n\nWith warm thanks and every good wish to you,\n\nBen Adeyemi",
+  "input_tokens": 363,
+  "output_tokens": 238
+ },
+ {
+  "facts": {
+   "first name": "Lisa",
+   "purpose": "offer help",
+   "signed by": "Grace Liu",
+   "monthly gift": "$60.00",
+   "last payment that didn't go through": "5 November 2026"
+  },
+  "text": "Dear Lisa,\n\nThank you for your support of Brightwater Children's Trust and the children's home in Zambia. It means a great deal to us.\n\nI'm writing to let you know that your monthly gift of $60.00 didn't go through on 5 November 2026. Please don't worry, as this happens often.\n\nIf you would like to pause or stop your giving, that is completely fine, and there is no need to explain. We are grateful for the kindness you have already shown.\n\nIf it would help to talk anything through, I would be very happy to arrange a call. Just let me know, and we can find a time that suits you.\n\nWith warm wishes,\n\nGrace Liu",
+  "input_tokens": 363,
+  "output_tokens": 238
+ },
+ {
+  "facts": {
+   "first name": "Robert",
+   "purpose": "offer help",
+   "signed by": "Grace Liu",
+   "monthly gift": "$90.00",
+   "last payment that didn't go through": "5 November 2026"
+  },
+  "text": "Dear Robert,\n\nThank you for being a monthly supporter of Brightwater Children's Trust. It means a great deal to us.\n\nI'm writing to let you know that your monthly gift of $90.00, due on 5 November 2026, didn't go through. Please don't worry about it. This happens often, and we're simply getting in touch in case it's helpful to know.\n\nIf you would like to pause your giving, or stop altogether, that is completely fine, and we would be just as grateful for the kindness you have already shown.\n\nIf you'd like to talk anything through, I'd be very glad to arrange a call at a time that suits you.\n\nWith warm wishes,\n\nGrace Liu",
+  "input_tokens": 363,
+  "output_tokens": 238
+ },
+ {
+  "facts": {
+   "first name": "Joseph",
+   "purpose": "offer help",
+   "signed by": "Grace Liu",
+   "monthly gift": "$45.00",
+   "last payment that didn't go through": "5 November 2026"
+  },
+  "text": "Dear Joseph,\n\nThank you for supporting Brightwater Children's Trust with your monthly gift of $45.00.\n\nI wanted to let you know, gently, that the payment on 5 November 2026 didn't go through. Please don't worry about it. This happens often, and we understand that these things come up.\n\nIf you would like to pause your monthly gift, or stop it altogether, that is completely fine. There is no pressure either way, and we are grateful for the kindness you have already shown.\n\nIf it would help to talk anything through, I would be very happy to arrange a call with you at a time that suits you.\n\nWith warm wishes,\n\nGrace Liu",
+  "input_tokens": 363,
+  "output_tokens": 238
+ },
+ {
+  "facts": {
+   "first name": "William",
+   "purpose": "offer help",
+   "signed by": "Grace Liu",
+   "monthly gift": "$90.00",
+   "last payment that didn't go through": "5 November 2026"
+  },
+  "text": "Dear William,\n\nThank you for the monthly gift of $90.00 you have been giving to Brightwater Children's Trust. It is kind of you to support the children's home in Zambia in this way.\n\nI wanted to let you know that your payment on 5 November 2026 didn't go through. This happens often, so please don't worry about it.\n\nIf you would like to pause your gift, or stop it altogether, that is completely fine. There would be no hard feelings at all, only our thanks.\n\nIf it would help to talk anything over, I would be very glad to arrange a call at a time that suits you.\n\nWith warm wishes,\n\nGrace Liu",
+  "input_tokens": 363,
+  "output_tokens": 238
+ },
+ {
+  "facts": {
+   "first name": "Kenneth",
+   "purpose": "offer help",
+   "signed by": "Grace Liu",
+   "monthly gift": "$45.00",
+   "last payment that didn't go through": "5 November 2026"
+  },
+  "text": "Dear Kenneth,\n\nThank you for your monthly gift of $45.00 to Brightwater Children's Trust. It is kind of you to support the children's home in Zambia in this way.\n\nI'm writing to let you know that your payment on 5 November 2026 didn't go through. Please don't worry, as this happens often.\n\nIf you would like to pause your giving, or stop it altogether, that is completely fine. There would be no hard feelings at all, and we would remain grateful for your kindness.\n\nIf it would help to talk anything through, I would be very happy to arrange a call with you.\n\nWith warm wishes,\n\nGrace Liu",
+  "input_tokens": 363,
+  "output_tokens": 238
+ }
+]

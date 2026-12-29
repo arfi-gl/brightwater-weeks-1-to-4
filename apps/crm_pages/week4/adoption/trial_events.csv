@@ -1,0 +1,174 @@
+at,staff,what,letter_id
+2027-01-04 09:07:03,Luke Harmon,opened list,
+2027-01-04 09:20:29,Ben Adeyemi,opened list,
+2027-01-04 09:21:32,Ben Adeyemi,opened letter,r01
+2027-01-04 09:29:30,Ben Adeyemi,edited,r01
+2027-01-04 09:29:50,Ben Adeyemi,approved,r01
+2027-01-04 09:32:32,Ben Adeyemi,sent,r01
+2027-01-04 09:34:51,Ben Adeyemi,opened letter,r02
+2027-01-04 09:41:11,Ben Adeyemi,edited,r02
+2027-01-04 09:41:31,Ben Adeyemi,approved,r02
+2027-01-04 09:43:53,Ben Adeyemi,sent,r02
+2027-01-04 10:12:20,Carla Mendes,opened list,
+2027-01-04 10:13:00,Carla Mendes,opened letter,r03
+2027-01-04 10:17:12,Carla Mendes,approved,r03
+2027-01-04 10:19:49,Carla Mendes,sent,r03
+2027-01-04 10:20:52,Carla Mendes,opened letter,r04
+2027-01-04 10:24:28,Carla Mendes,approved,r04
+2027-01-04 10:25:18,Carla Mendes,sent,r04
+2027-01-04 10:28:08,Carla Mendes,opened letter,r05
+2027-01-04 10:31:14,Carla Mendes,approved,r05
+2027-01-04 10:32:15,Carla Mendes,sent,r05
+2027-01-04 11:03:03,Luke Harmon,opened list,
+2027-01-04 11:04:00,Grace Liu,opened list,
+2027-01-04 11:05:00,Grace Liu,opened letter,r06
+2027-01-04 11:10:30,Grace Liu,approved,r06
+2027-01-04 11:13:03,Grace Liu,sent,r06
+2027-01-04 11:20:00,Grace Liu,opened letter,r07
+2027-01-04 11:24:48,Grace Liu,approved,r07
+2027-01-04 11:26:02,Grace Liu,sent,r07
+2027-01-04 12:58:13,Luke Harmon,opened list,
+2027-01-04 13:13:27,Luke Harmon,opened list,
+2027-01-05 08:20:02,Luke Harmon,opened list,
+2027-01-05 09:08:24,Ben Adeyemi,opened list,
+2027-01-05 09:10:20,Ben Adeyemi,opened letter,r08
+2027-01-05 09:14:54,Ben Adeyemi,rejected,r08
+2027-01-05 09:20:06,Ben Adeyemi,opened letter,r09
+2027-01-05 09:28:20,Ben Adeyemi,edited,r09
+2027-01-05 09:28:40,Ben Adeyemi,approved,r09
+2027-01-05 09:30:27,Ben Adeyemi,sent,r09
+2027-01-05 10:34:31,Luke Harmon,opened list,
+2027-01-05 14:01:00,Grace Liu,opened list,
+2027-01-05 14:02:00,Grace Liu,opened letter,r10
+2027-01-05 14:07:06,Grace Liu,rejected,r10
+2027-01-05 17:37:15,Luke Harmon,opened list,
+2027-01-06 09:06:26,Ben Adeyemi,opened list,
+2027-01-06 09:07:50,Ben Adeyemi,opened letter,r11
+2027-01-06 09:14:29,Ben Adeyemi,edited,r11
+2027-01-06 09:14:49,Ben Adeyemi,approved,r11
+2027-01-06 09:16:48,Ben Adeyemi,sent,r11
+2027-01-06 09:20:26,Ben Adeyemi,opened letter,r12
+2027-01-06 09:24:06,Ben Adeyemi,approved,r12
+2027-01-06 09:27:21,Ben Adeyemi,sent,r12
+2027-01-06 09:49:26,Luke Harmon,opened list,
+2027-01-06 10:30:00,Grace Liu,opened list,
+2027-01-06 10:31:00,Grace Liu,opened letter,r13
+2027-01-06 10:35:04,Grace Liu,edited,r13
+2027-01-06 10:35:24,Grace Liu,approved,r13
+2027-01-06 10:38:37,Grace Liu,sent,r13
+2027-01-06 10:44:00,Grace Liu,opened letter,r14
+2027-01-06 10:47:54,Grace Liu,rejected,r14
+2027-01-06 12:30:12,Luke Harmon,opened list,
+2027-01-06 15:40:05,Carla Mendes,opened list,
+2027-01-06 15:40:35,Carla Mendes,opened letter,r15
+2027-01-06 15:41:59,Carla Mendes,approved,r15
+2027-01-06 15:42:54,Carla Mendes,opened letter,r16
+2027-01-06 15:43:54,Carla Mendes,approved,r16
+2027-01-06 15:44:02,Carla Mendes,sent,r15
+2027-01-06 15:44:49,Carla Mendes,opened letter,r17
+2027-01-06 15:45:37,Carla Mendes,approved,r17
+2027-01-06 15:45:56,Carla Mendes,sent,r16
+2027-01-06 15:47:39,Carla Mendes,sent,r17
+2027-01-06 16:41:12,Luke Harmon,opened list,
+2027-01-07 09:29:42,Ben Adeyemi,opened list,
+2027-01-07 09:31:03,Ben Adeyemi,opened letter,r18
+2027-01-07 09:37:39,Ben Adeyemi,edited,r18
+2027-01-07 09:37:59,Ben Adeyemi,approved,r18
+2027-01-07 09:40:40,Ben Adeyemi,sent,r18
+2027-01-07 11:31:02,Luke Harmon,opened list,
+2027-01-07 13:14:00,Grace Liu,opened list,
+2027-01-07 13:15:00,Grace Liu,opened letter,r19
+2027-01-07 13:19:00,Grace Liu,approved,r19
+2027-01-07 13:22:06,Grace Liu,sent,r19
+2027-01-07 13:28:00,Grace Liu,opened letter,r20
+2027-01-07 13:30:12,Grace Liu,rejected,r20
+2027-01-07 14:28:15,Luke Harmon,opened list,
+2027-01-07 15:14:26,Luke Harmon,opened list,
+2027-01-08 09:10:45,Ben Adeyemi,opened list,
+2027-01-08 09:12:13,Ben Adeyemi,opened letter,r21
+2027-01-08 09:13:49,Luke Harmon,opened list,
+2027-01-08 09:15:43,Ben Adeyemi,approved,r21
+2027-01-08 09:17:37,Ben Adeyemi,sent,r21
+2027-01-08 09:21:38,Ben Adeyemi,opened letter,r22
+2027-01-08 09:25:32,Ben Adeyemi,rejected,r22
+2027-01-08 09:49:00,Grace Liu,opened list,
+2027-01-08 09:50:00,Grace Liu,opened letter,r23
+2027-01-08 09:53:42,Grace Liu,approved,r23
+2027-01-08 09:54:33,Grace Liu,sent,r23
+2027-01-08 10:02:00,Grace Liu,opened letter,r24
+2027-01-08 10:04:00,Grace Liu,opened letter,r25
+2027-01-08 11:16:16,Luke Harmon,opened list,
+2027-01-08 14:02:02,Luke Harmon,opened list,
+2027-01-08 15:15:33,Luke Harmon,opened list,
+2027-01-11 09:15:40,Grace Liu,opened list,
+2027-01-11 09:23:37,Ben Adeyemi,opened list,
+2027-01-11 09:25:24,Ben Adeyemi,opened letter,r26
+2027-01-11 09:31:58,Ben Adeyemi,edited,r26
+2027-01-11 09:32:18,Ben Adeyemi,approved,r26
+2027-01-11 09:34:16,Ben Adeyemi,sent,r26
+2027-01-11 09:37:13,Ben Adeyemi,opened letter,r27
+2027-01-11 09:43:35,Ben Adeyemi,edited,r27
+2027-01-11 09:43:55,Ben Adeyemi,approved,r27
+2027-01-11 09:46:33,Ben Adeyemi,sent,r27
+2027-01-11 11:09:20,Luke Harmon,opened list,
+2027-01-11 12:59:20,Luke Harmon,opened list,
+2027-01-11 14:03:57,Luke Harmon,opened list,
+2027-01-12 09:38:44,Ben Adeyemi,opened list,
+2027-01-12 09:40:34,Ben Adeyemi,opened letter,r28
+2027-01-12 09:41:55,Luke Harmon,opened list,
+2027-01-12 09:48:29,Ben Adeyemi,edited,r28
+2027-01-12 09:48:49,Ben Adeyemi,approved,r28
+2027-01-12 09:50:06,Ben Adeyemi,sent,r28
+2027-01-12 14:50:45,Luke Harmon,opened list,
+2027-01-12 16:46:30,Carla Mendes,opened list,
+2027-01-12 16:51:35,Carla Mendes,opened letter,r29
+2027-01-12 16:51:47,Carla Mendes,approved,r29
+2027-01-12 16:51:52,Carla Mendes,opened letter,r30
+2027-01-12 16:52:02,Carla Mendes,approved,r30
+2027-01-12 16:52:07,Carla Mendes,opened letter,r31
+2027-01-12 16:52:18,Carla Mendes,approved,r31
+2027-01-12 16:52:23,Carla Mendes,opened letter,r32
+2027-01-12 16:52:35,Carla Mendes,approved,r32
+2027-01-12 16:52:40,Carla Mendes,opened letter,r33
+2027-01-12 16:52:47,Carla Mendes,approved,r33
+2027-01-12 16:52:52,Carla Mendes,opened letter,r34
+2027-01-12 16:53:01,Carla Mendes,approved,r34
+2027-01-12 16:53:06,Carla Mendes,opened letter,r35
+2027-01-12 16:53:17,Carla Mendes,approved,r35
+2027-01-12 16:53:22,Carla Mendes,opened letter,r36
+2027-01-12 16:53:30,Carla Mendes,approved,r36
+2027-01-12 17:57:41,Luke Harmon,opened list,
+2027-01-13 08:05:27,Luke Harmon,opened list,
+2027-01-13 09:09:36,Ben Adeyemi,opened list,
+2027-01-13 09:10:51,Ben Adeyemi,opened letter,r37
+2027-01-13 09:15:37,Ben Adeyemi,approved,r37
+2027-01-13 09:18:09,Ben Adeyemi,sent,r37
+2027-01-13 09:20:50,Ben Adeyemi,opened letter,r38
+2027-01-13 09:25:02,Ben Adeyemi,rejected,r38
+2027-01-13 14:55:36,Luke Harmon,opened list,
+2027-01-13 15:13:59,Luke Harmon,opened list,
+2027-01-13 17:06:47,Carla Mendes,sent,r29
+2027-01-13 17:07:02,Carla Mendes,sent,r30
+2027-01-13 17:07:18,Carla Mendes,sent,r31
+2027-01-13 17:07:35,Carla Mendes,sent,r32
+2027-01-13 17:07:47,Carla Mendes,sent,r33
+2027-01-13 17:08:01,Carla Mendes,sent,r34
+2027-01-13 17:08:17,Carla Mendes,sent,r35
+2027-01-13 17:08:30,Carla Mendes,sent,r36
+2027-01-14 09:40:22,Ben Adeyemi,opened list,
+2027-01-14 09:41:53,Ben Adeyemi,opened letter,r39
+2027-01-14 09:48:18,Ben Adeyemi,edited,r39
+2027-01-14 09:48:38,Ben Adeyemi,approved,r39
+2027-01-14 09:49:33,Ben Adeyemi,sent,r39
+2027-01-14 10:42:30,Luke Harmon,opened list,
+2027-01-14 12:41:20,Luke Harmon,opened list,
+2027-01-14 13:51:57,Luke Harmon,opened list,
+2027-01-15 09:22:47,Ben Adeyemi,opened list,
+2027-01-15 09:24:07,Ben Adeyemi,opened letter,r40
+2027-01-15 09:30:35,Ben Adeyemi,edited,r40
+2027-01-15 09:30:55,Ben Adeyemi,approved,r40
+2027-01-15 09:32:20,Ben Adeyemi,sent,r40
+2027-01-15 11:21:59,Luke Harmon,opened list,
+2027-01-15 13:25:31,Luke Harmon,opened list,
+2027-01-15 14:51:43,Luke Harmon,opened list,
+2027-01-15 16:51:17,Luke Harmon,opened list,

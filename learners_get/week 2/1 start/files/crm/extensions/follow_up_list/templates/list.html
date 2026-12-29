@@ -1,0 +1,13 @@
+{% extends "base.html" %}{% import "parts.html" as ui %}
+{% block title %}Follow-up list{% endblock %}
+{% macro rows(items) %}<div class="scroll"><table><thead><tr><th>Donor</th><th>Reason</th><th>Why now</th><th>Next step</th><th></th></tr></thead><tbody>
+{% for i in items %}<tr><td>{{ ui.person(i.donor_id, i.name) }}</td><td>{{ i.reason|label }}</td><td class="why">{{ i.why }}</td><td>{{ steps[i.next_step] }}</td>
+<td>{% if i.letter %}<a class="btn second" href="{{ home }}letters/{{ i.letter.id }}">Open {{ i.letter.status }}</a>{% elif i.next_step == "letter" %}<form method="post" action="{{ home }}draft/{{ i.donor_id }}"><button class="second">Draft letter</button></form>{% else %}<a class="btn second" href="/donors/{{ i.donor_id }}/contact">Log contact</a>{% endif %}</td></tr>{% endfor %}
+</tbody></table></div>{% endmacro %}
+{% block main %}
+<div class="head"><h1>Follow-up list</h1><p>{{ total }} donors, {{ groups|map(attribute=1)|map("length")|sum }} of them this week</p><a class="btn second" href="{{ home }}letters">Letters</a></div>
+{% if problems %}<div class="notice bad" role="alert"><strong>Some rows can't be shown.</strong>{% for p in problems[:10] %}<div>{{ p }}</div>{% endfor %}</div>{% endif %}
+{% for name, week, later in groups %}<section class="card"><h2>{{ name }} ({{ week|length }} this week)</h2>{{ rows(week) }}
+{% if later %}<details><summary>{{ later|length }} waiting for another week</summary>{{ rows(later) }}</details>{% endif %}</section>
+{% else %}<section class="card"><h2>Nobody is on the list yet</h2><p>Write your rules in <strong>extensions/follow_up_list/rules.py</strong>, then reload this page.</p></section>{% endfor %}
+{% endblock %}

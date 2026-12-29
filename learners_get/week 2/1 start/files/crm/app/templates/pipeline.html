@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block title %}Pipeline{% endblock %}
+{% block main %}
+<div class="head"><h1>Pipeline</h1><p>Larger gifts staff plan to ask for</p></div>
+<div class="board">{% for stage, asks in stages %}
+<section class="col"><h2>{{ stage|label }} <span>{{ asks|length }}, {{ asks|sum(attribute="amount")|dollars }}</span></h2>
+{% for a in asks %}<div class="deal"><a href="/donors/{{ a.donor_id }}">{{ a.name }}</a><div><strong>{{ a.amount|dollars }}</strong> by {{ a.expected_date|day }}</div>
+<p>{{ "{:.0%}".format(a.probability) }} likely, {{ a.fund }} fund</p><p>{{ a.staff }}: {{ a.next_action }}</p>{% if editing %}<form method="post" action="/pipeline/{{ a.id }}"><label>Stage<select name="stage" onchange="this.form.submit()">{% for s, _ in stages %}<option value="{{ s }}"{% if s == stage %} selected{% endif %}>{{ s|label }}</option>{% endfor %}</select></label><noscript><button class="second">Move</button></noscript></form>{% endif %}</div>{% endfor %}</section>{% endfor %}</div>
+{% endblock %}

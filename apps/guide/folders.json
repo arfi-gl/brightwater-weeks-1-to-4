@@ -1,0 +1,6 @@
+{"learners_get": ["What learners get", "Everything a learner receives, in the order they receive it."],
+ "finished_work": ["A finished learner repo", "What one learner's repo looks like at the end of Week 4, using our strong samples. Has the answers."],
+ "course_team": ["For mentors and markers", "Mentor guides, marking guides, answer keys, and strong and weak samples for each week."],
+ "docs": ["About the course", "The walkthrough with pictures, and how each week is designed."],
+ "screenshots": ["Screenshots", "Pictures of the main screens."],
+ "story": ["The story on one page", "The illustrated story. Works without starting anything."]}

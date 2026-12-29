@@ -1,0 +1,8 @@
+{% extends "base.html" %}{% import "parts.html" as ui %}
+{% block title %}Tasks{% endblock %}
+{% block main %}
+<div class="head"><h1>Tasks</h1><p>{{ rows|length }} {{ show }}</p></div>
+<div class="views"><a href="/tasks"{% if show == "open" %} aria-current="true"{% endif %}>Open</a><a href="/tasks?show=done"{% if show == "done" %} aria-current="true"{% endif %}>Done</a></div>
+<div class="card scroll"><table><tr><th>Due</th><th>Task</th><th>Donor</th><th>Assigned to</th>{% if editing and show == "open" %}<th></th>{% endif %}</tr>
+{% for t in rows %}<tr><td>{{ t.due_date|day }}</td><td>{{ t.description }}</td><td>{{ ui.person(t.donor_id, t.name) }}</td><td>{{ t.staff or "–" }}</td>{% if editing and show == "open" %}<td><form method="post" action="/tasks/{{ t.id }}/done"><button class="second">Mark done</button></form></td>{% endif %}</tr>{% endfor %}</table></div>
+{% endblock %}

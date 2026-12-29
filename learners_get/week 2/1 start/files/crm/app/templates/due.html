@@ -1,0 +1,10 @@
+{% extends "base.html" %}{% import "parts.html" as ui %}
+{% block title %}Contact due{% endblock %}
+{% block main %}
+<div class="head"><h1>Contact due</h1><p>Donors on close or personal care, by when they are next due to hear from someone</p></div>
+<div class="views"><a href="/due"{% if not staff %} aria-current="true"{% endif %}>Everyone</a>{% for id, name in team %}<a href="/due?staff={{ id }}"{% if staff == id %} aria-current="true"{% endif %}>{{ name }}</a>{% endfor %}</div>
+{% for title, rows in groups.items() %}<section class="card"><h2>{{ title }} ({{ rows|length }})</h2>
+{% if rows %}<div class="scroll tall"><table><thead><tr><th>Donor</th><th>Care level</th><th>Looked after by</th><th>Last personal contact</th><th>Due</th></tr></thead><tbody>
+{% for r in rows %}<tr><td>{{ ui.person(r.id, r.name) }}</td><td>{{ r.care_level|label }}</td><td>{{ r.owner or "Unassigned" }}</td><td>{{ r.last|day if r.last else "None on record" }}</td><td>{{ r.due|day if r.due else "Now" }}</td></tr>{% endfor %}
+</tbody></table></div>{% else %}<p class="empty">Nobody.</p>{% endif %}</section>{% endfor %}
+{% endblock %}

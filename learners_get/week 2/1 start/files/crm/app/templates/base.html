@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}Home{% endblock %} · DonorBase</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="/static/style.css"><script src="/static/app.js" defer></script>
+</head>
+{%- set path = request.url.path %}
+{%- macro item(href, text, icon, on) %}<a href="{{ href }}"{% if on %} aria-current="page"{% endif %}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="{{ icon }}"/></svg>{{ text }}</a>{% endmacro %}
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="side" aria-label="Main">
+  <a class="logo" href="/"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20S4 15 4 9.5A4.3 4.3 0 0112 7a4.3 4.3 0 018 2.5C20 15 12 20 12 20z"/></svg></i>DonorBase</a>
+  {{ item("/", "Home", "M4 11l8-7 8 7v9h-5v-6H9v6H4z", path == "/") }}
+  {{ item("/donors", "Donors", "M9 11a3.5 3.5 0 100-7 3.5 3.5 0 000 7zM3 20c0-3.5 2.7-6 6-6s6 2.5 6 6M16 4.5a3.5 3.5 0 010 6.5M18 14.5c2 .8 3 2.8 3 5.5", path.startswith("/donors")) }}
+  {{ item("/pipeline", "Pipeline", "M4 5h4v14H4zM10 5h4v9h-4zM16 5h4v6h-4z", path == "/pipeline") }}
+  {{ item("/tasks", "Tasks", "M5 4h14v16H5zM8.5 12l2.5 2.5 4.5-5", path == "/tasks") }}
+  {{ item("/team", "Team", "M12 12a4 4 0 100-8 4 4 0 000 8zM4 20c.5-3.5 3.5-6 8-6s7.5 2.5 8 6", path == "/team") }}
+{% if editing %}  {{ item("/due", "Contact due", "M5 5h14v15H5zM5 10h14M9 3v4M15 3v4", path == "/due") }}
+  <h2>Extensions</h2>
+{% for href, title in extensions %}  {{ item(href, title, "M5 5h6v6H5zM13 5h6v6h-6zM5 13h6v6H5zM16 13v6M13 16h6", path.startswith(href)) }}
+{% else %}  <p class="soft none">None yet</p>
+{% endfor %}  <h2>Records</h2>
+  {{ item("/history", "Change history", "M12 7v5l3 2M4 12a8 8 0 102.5-5.8L4 8M4 4v4h4", path == "/history") }}
+{% endif %}</nav>
+<div class="page">
+<header class="bar">
+  <form action="/donors" role="search"><input name="q" type="search" placeholder="Search donors" aria-label="Search donors"></form>
+{% if editing %}  <form class="who" method="post" action="/me"><input type="hidden" name="back" value="{{ path if request.method == 'GET' else '/' }}"><label>Working as <select name="staff_id" onchange="this.form.submit()">{% for s in current_staff() %}<option value="{{ s.id }}"{% if s.id == me(request) %} selected{% endif %}>{{ s.name }}</option>{% endfor %}</select></label><noscript><button class="quiet">Change</button></noscript></form>
+{% else %}  <span class="who">Brightwater Children's Trust, guest</span>
+{% endif %}  <form method="post" action="/logout"><button class="quiet">Sign out</button></form>
+</header>
+{% if temporary %}<p class="notice warn top"><strong>Changes here will be lost.</strong> No database is connected. Set DATABASE_URL.</p>
+{% endif %}<main id="main">{% block main %}{% endblock %}</main>
+<footer>{{ "Your own copy. Changes are saved and can be undone." if editing else "View-only guest access." }} Records to 30 November 2026. Brightwater is fictional; all people and gifts are made up.</footer>
+</div>
+<div id="tip" aria-hidden="true" hidden></div>
+</body>
+</html>

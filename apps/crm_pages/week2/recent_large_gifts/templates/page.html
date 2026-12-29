@@ -1,0 +1,8 @@
+{% extends "base.html" %}{% import "parts.html" as ui %}
+{% block title %}Recent large gifts{% endblock %}
+{% block main %}
+<div class="head"><h1>Recent large gifts</h1><p>{{ gifts|length }} of $5,000 or more since 1 October</p></div>
+<div class="card scroll"><table><thead><tr><th>Donor</th><th>Date</th><th class="n">Amount</th><th>Fund</th></tr></thead><tbody>
+{% for g in gifts %}<tr><td>{{ ui.person(g.donor_id, g.name) }}</td><td>{{ g.gift_date|day }}</td><td class="n">{{ g.amount|money }}</td><td>{{ g.fund|label }}</td></tr>{% endfor %}
+</tbody></table></div>
+{% endblock %}
