@@ -4,7 +4,6 @@ A working version of the project that runs through the Forward Deployed Engineer
 
 The client is **Brightwater Children's Trust**, a charity that runs a children's home in Zambia. It bought an AI tool that picks which donors to write to and drafts the letters. Its staff have stopped trusting it. **The charity, its people and its records are all made up.**
 
-> **Please keep this repo private.** It holds the answer keys and a finished solution, so learners shouldn't see it.
 
 ![The finished follow-up list in the client's CRM](screenshots/07-week-2-finished-list.jpg)
 
